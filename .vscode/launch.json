@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch SocketCore.Server",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build SocketCore.Server",
+      "program": "${workspaceFolder}/src/SocketCore.Server/bin/Debug/net8.0/SocketCore.Server.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/SocketCore.Server",
+      "console": "externalTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
