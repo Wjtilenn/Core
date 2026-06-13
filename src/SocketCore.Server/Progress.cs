@@ -23,6 +23,7 @@ class MainCLass {
 
         listenfd.BeginAccept(AcceptCallback, listenfd);
 
+        Console.ReadLine();
     }
 
     public static void AcceptCallback(IAsyncResult ar) {
