@@ -63,6 +63,7 @@ class MainCLass {
 
             string recvStr = Encoding.Default.GetString(state.readBuff, 0, count);
             byte[] sendBytes = Encoding.Default.GetBytes(recvStr);
+            clientfd.Send(sendBytes);
             clientfd.BeginReceive(state.readBuff, 0, 1024, 0, ReceiveCallback, state);
             
         } catch (SocketException ex) {
