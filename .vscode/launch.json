@@ -2,13 +2,13 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Launch SocketCore.Server",
+      "name": "Launch Network",
       "type": "coreclr",
       "request": "launch",
-      "preLaunchTask": "build SocketCore.Server",
-      "program": "${workspaceFolder}/src/SocketCore.Server/bin/Debug/net8.0/SocketCore.Server.dll",
+      "preLaunchTask": "build Network",
+      "program": "${workspaceFolder}/src/Network/bin/Debug/net10.0/Network.dll",
       "args": [],
-      "cwd": "${workspaceFolder}/src/SocketCore.Server",
+      "cwd": "${workspaceFolder}/src/Network",
       "console": "externalTerminal",
       "stopAtEntry": false
     }

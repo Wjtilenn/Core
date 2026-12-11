@@ -2,7 +2,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketCore.Server", "src\SocketCore.Server\SocketCore.Server.csproj", "{E75AE736-795E-45CB-8C38-A4014D831662}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Network", "src\Network\Network.csproj", "{E75AE736-795E-45CB-8C38-A4014D831662}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
